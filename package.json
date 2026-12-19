@@ -1,0 +1,7 @@
+{
+  "name": "creators-app",
+  "private": true,
+  "scripts": { "dev": "next dev", "build": "next build", "start": "next start", "assets": "node scripts/fetch-assets.mjs" },
+  "dependencies": { "next": "^16", "react": "^19", "react-dom": "^19", "geist": "^1", "@fontsource/inter": "^5", "@fontsource/figtree": "^5", "@fontsource/dm-sans": "^5", "@fontsource/urbanist": "^5" },
+  "devDependencies": { "typescript": "^5", "@types/react": "^19", "@types/node": "^22", "tailwindcss": "^4", "@tailwindcss/postcss": "^4" }
+}
